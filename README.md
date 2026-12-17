@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/huttey/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/huttey/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/reward.svg)
 
+Bounty: https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9
+
 Validates each input line as an IBAN: spaces stripped, letters upper-cased,
 `^[A-Z]{2}\d{2}[A-Z0-9]+$`, length 15-34, and the rotated value
 (first four characters moved to the end, letters as 10-35) congruent to
